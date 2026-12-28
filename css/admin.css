@@ -488,7 +488,7 @@ img {
     align-items: center;
     justify-content: center;
     gap: 8px;
-    background: var(--royal-blue);
+    background: var(--orange);
     color: var(--white);
     padding: 10px 20px;
     border: none;
